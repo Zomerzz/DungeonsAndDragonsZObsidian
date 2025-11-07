@@ -1,0 +1,3 @@
+La sessione si apre con il Party nel [[sanctum]], dopo aver completato l'esplorazione del sacrario blindshot, [[Kat'tul]] e [[Yamato]] si trovano al interno del [[sanctum]] mentre [[Sakine]] e [[Jaden]] discutono dentro al sacrario, 
+
+Nel osservatorio, [[Jaden]] e [[Sakine]] discutono sul fatto che [[Sakine]] abbia visto l'altare di [[Shar]] anche chiambile [[Nuitari]] nonostante lei avesse fatto un patto con [[Mystra]] anche chiamabile [[Lunitari]], [[Jaden]] deve quindi fare da tramite in una scomoda conversazione tra [[Lunitari]] e [[Sakine]] dove alla fine lei evince il fatto che nonostante lei sia sua figlia, e sia una parte di [[Mystra]], a quanto pare [[Sakine]] è maggiormente affine a [[Nuitari]] 

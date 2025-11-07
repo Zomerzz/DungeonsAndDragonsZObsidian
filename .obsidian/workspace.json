@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "7de40298be4a7003",
+    "type": "split",
+    "children": [
+      {
+        "id": "1456725d4131f201",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99d1821a5e248ac1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Vecna/sessioni/Sessione 15.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Sessione 15"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "915d7947e1661bf9",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d11c00dff4da401",
+        "type": "tabs",
+        "dimension": 49.54499494438827,
+        "children": [
+          {
+            "id": "26cb0e76304c6e4e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ea74853659f4d8df",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4f06446a63b3a84c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "d59cd0e828083e10",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
+            }
+          }
+        ]
+      },
+      {
+        "id": "74e1c2c21bdea610",
+        "type": "tabs",
+        "dimension": 50.45500505561172,
+        "children": [
+          {
+            "id": "a0d19d0ea0515b74",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 246
+  },
+  "right": {
+    "id": "b673148f823c8c2f",
+    "type": "split",
+    "children": [
+      {
+        "id": "4c3044b8203979fd",
+        "type": "tabs",
+        "dimension": 56.97674418604651,
+        "children": [
+          {
+            "id": "5defc6bd59b9a39b",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ff90ce271c5b9ea6",
+        "type": "tabs",
+        "dimension": 43.02325581395349,
+        "children": [
+          {
+            "id": "cc25131fa2557103",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 415
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "obisidian-note-linker:Note Linker": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-kanban:Create new board": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "templater-obsidian:Templater": false,
+      "smart-connections:Open: Smart Chat": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Connections: Open random connection": true,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "cc25131fa2557103",
+  "lastOpenFiles": [
+    "Vecna/sessioni/Sessione 15.md",
+    "Vecna/NPC/Divinità/Shar.md",
+    "Vecna/NPC/Divinità",
+    "Vecna/NPC/Divinità/Lunitari.md",
+    "Vecna/NPC/Divinità/Nuitari.md",
+    "Vecna/sessioni/sessione 9.md",
+    "Vecna/sessioni/Untitled",
+    "Vecna/luoghi/piani esterni/Pandemonio/Pandemonium.md",
+    "Vecna/sessioni/sessione 8.md",
+    "Vecna/NPC/Candlekeep/Funtis.md",
+    "00 Immagin/Funtis.png",
+    "Vecna/sessioni/Combattimenti/Combat 2.md",
+    "Vecna/sessioni/Sessione 7.md",
+    "Vecna/luoghi/Piani interni/Toril/Candlekeep/Mausoleo dei BookWirm.md",
+    "Vecna/NPC/Candlekeep/Morfeo blackstar.md",
+    "Vecna/NPC/Candlekeep/zarai.md",
+    "Vecna/sessioni/sessione 5.md",
+    "Vecna/sessioni/sessione 6.md",
+    "Vecna/luoghi/Piani interni/Toril/Neverwinter/Neverwinter.md",
+    "Vecna/luoghi/Piani interni/Toril/Neverwinter",
+    "Vecna/NPC/Candlekeep/Tullius Menegrad.md",
+    "Vecna/sessioni/Combattimenti/Comabat 1.md",
+    "Vecna/NPC/Mare astrale/Krux.md",
+    "Vecna/sessioni/sessione 4.md",
+    "Vecna/sessioni/sessione 3.md",
+    "Vecna/sessioni/sessione 2.md",
+    "Mago folle/sessioni/2° piano/Sessione 12.md",
+    "Mago folle/sessioni/2° piano/Sessione 11.md",
+    "Mago folle/sessioni/Combattimenti/Combat 6.md",
+    "Mago folle/Party/Nadyrr.md",
+    "Mago folle/sessioni/Sessioni.canvas",
+    "Mago folle/Luoghi/Piani del dungeon",
+    "00 Immagin/Myrim.png",
+    "DND compendium/RE&.logo.png",
+    "DND compendium/Treasure (Alt)",
+    "DND compendium/Treasure",
+    "DND compendium/Spells (Alt)",
+    "DND compendium/Spells",
+    "DND compendium/Races",
+    "DND compendium/Monsters (Alt)",
+    "DND.SRD.Wiki-main/RE&.logo.png",
+    "00 Immagin/Mordenkeinen.png",
+    "00 Immagin/Stanza delle colonne lv1.png",
+    "00 Immagin/Il bazar goblin.png",
+    "Formula della forza/Personaggi/diagramma del party.canvas",
+    "Untitled.canvas",
+    "00 Immagin/Sala con la mappa.png",
+    "00 Immagin/Intersezzione corridoio delle statue lv1.png",
+    "00 Immagin/Corridoio delle statue.png",
+    "01 Formula della forza/Party diagram.canvas",
+    "01 Formula della forza/NPC/Aramis/Aramis.canvas",
+    "01 Formula della forza/Untitled.canvas"
+  ]
+}

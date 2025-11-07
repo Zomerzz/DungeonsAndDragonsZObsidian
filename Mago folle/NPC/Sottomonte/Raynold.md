@@ -1,0 +1,1 @@
+statura minuta, fisico aggraziato, la pelle pallida dal tono, vampirico occhi rossi e vanne lunghe

@@ -1,0 +1,113 @@
+{
+	"edges":[
+		{
+			"id":"74ee60e0e6a31c25",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"161590bc6695fab0",
+			"fromSide":"right",
+			"toNode":"194dbf764469adc8",
+			"toSide":"left"
+		},
+		{
+			"id":"2444d562f9302e24",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"194dbf764469adc8",
+			"fromSide":"right",
+			"toNode":"c832b124d5b25d82",
+			"toSide":"left"
+		},
+		{
+			"id":"7a3c0ac5552901c3",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"c832b124d5b25d82",
+			"fromSide":"right",
+			"toNode":"813dcbcb84bf9db3",
+			"toSide":"left"
+		},
+		{
+			"id":"4b26c7950eef5fbd",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"813dcbcb84bf9db3",
+			"fromSide":"right",
+			"toNode":"6bf01fbc16f51d8d",
+			"toSide":"left"
+		},
+		{
+			"id":"4875a021a6fe3cb7",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"6bf01fbc16f51d8d",
+			"fromSide":"right",
+			"toNode":"710dea28d800f725",
+			"toSide":"left"
+		},
+		{
+			"id":"133e94a7f424d7fb",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"710dea28d800f725",
+			"fromSide":"right",
+			"toNode":"fd51b2dcb3a6a09a",
+			"toSide":"left"
+		},
+		{
+			"id":"fd653758f934c4f7",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"fd51b2dcb3a6a09a",
+			"fromSide":"right",
+			"toNode":"1878be457132ff41",
+			"toSide":"left"
+		},
+		{
+			"id":"9cc0c208bbd282ad",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"1878be457132ff41",
+			"fromSide":"right",
+			"toNode":"ac3436e612d9146f",
+			"toSide":"left"
+		},
+		{
+			"id":"17473b178b14487b",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"ac3436e612d9146f",
+			"fromSide":"right",
+			"toNode":"eb015cdf4d309d60",
+			"toSide":"left"
+		},
+		{
+			"id":"dfa076e0eb063a45",
+			"styleAttributes":{"pathfindingMethod":"square"},
+			"fromNode":"eb015cdf4d309d60",
+			"fromSide":"right",
+			"toNode":"79d769b7fb49b84e",
+			"toSide":"left"
+		},
+		{
+			"id":"f5ecd6afb465544d",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"79d769b7fb49b84e",
+			"fromSide":"right",
+			"toNode":"d0e21882c8adfdbb",
+			"toSide":"left"
+		}
+	],
+	"metadata":{
+		"frontmatter":{},
+		"version":"1.0-1.0"
+	},
+	"nodes":[
+		{"id":"0acec834eec328d9","type":"group","x":80,"y":-500,"width":5200,"height":980,"label":"Primo livello"},
+		{"id":"d31b27fc72a594bf","type":"group","x":5420,"y":-500,"width":1380,"height":980,"label":"Secondo livello"},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 9.md","id":"ac3436e612d9146f","type":"file","x":4260,"y":-180,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 8 ( roma ).md","id":"1878be457132ff41","type":"file","x":3660,"y":-380,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 1.md","id":"161590bc6695fab0","type":"file","x":-480,"y":-180,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 2.md","id":"194dbf764469adc8","type":"file","x":120,"y":-180,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 3.md","id":"c832b124d5b25d82","type":"file","x":720,"y":-180,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 4.md","id":"813dcbcb84bf9db3","type":"file","x":1280,"y":-180,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 5 ( roma ).md","id":"6bf01fbc16f51d8d","type":"file","x":1840,"y":-380,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 6 ( roma ).md","id":"710dea28d800f725","type":"file","x":2460,"y":-380,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 7 ( roma ).md","id":"fd51b2dcb3a6a09a","type":"file","x":3060,"y":-380,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/2° piano/Sessione 11.md","id":"79d769b7fb49b84e","type":"file","x":5480,"y":-180,"width":400,"height":400},
+		{"file":"Mago folle/sessioni/1° piano/Sessione 10.md","id":"eb015cdf4d309d60","type":"file","x":4840,"y":-180,"width":400,"height":400},
+		{"id":"d0e21882c8adfdbb","type":"file","file":"Mago folle/sessioni/2° piano/Sessione 12.md","x":6080,"y":-180,"width":400,"height":400}
+	]
+}

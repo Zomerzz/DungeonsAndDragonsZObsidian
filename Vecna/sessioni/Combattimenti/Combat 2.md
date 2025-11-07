@@ -1,0 +1,32 @@
+## Round 1
+
+- [[Kas]]
+	- Evoca uno [[Specter]]
+- [[Specter]] (di [[Kas]])
+	- non riesce a fare niente
+- [[Dresna]]
+	- si sposta verso il drago, ma non ci arriva
+- [[Morfeo blackstar]]
+	- Casta *hex*, sul **drago**
+- **AZIONE LEGGENDARIA DEL DRAGO**
+	- Si teletrasporta vicino [[Yamato]]
+- [[Krux]]
+	- Spara il drago per **8 Danni** con il suo moschetto
+- [[Yamato]]
+	- Attacca il drago per **27 Danni**
+- [[Jaden]]
+	- spara un dardo di fuoco per **23 Danni**
+- [[Opal]]
+	- Usa la runa verde, incrementando la sua taglia
+- [[Kat'tul]]
+	-  riattiva 2 delle rune, rendendolo vulnerabile agli attacchi
+- **DRAGO**
+	- usa il suo soffio facendo **72 danni**  a [[Sakine]], [[Jaden]], [[Opal]], [[Dresna]] [[Kat'tul]]
+	- buttando a terra [[Kat'tul]], [[Jaden]],
+- [[Shuon]]
+	- usa [[Cure Wounds]] su [[Kat'tul]] per **22 HP**
+- [[Sakine]]
+	- usa la sua trasformazione per *blindare* il drago
+	- e facendo **20 Danni** a [[Kas]] 
+- [[Geremia]]
+	- uccide il drago

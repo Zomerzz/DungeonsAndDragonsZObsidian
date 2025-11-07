@@ -1,0 +1,106 @@
+---
+tags:
+  - Combat-MM
+---
+## Round 1
+
+- [[Nadyrr]]
+	- Con la sua azione e azione bonus lancia 1000 bilie di ferro per terra caoticamente
+- [[ker'Chaek]]
+	- Usa la sua azione per trascinare uno dei banditi per farlo cadere 
+- Bandito 1
+	- Attacca [[Nadyrr]] per un totale di **5 danni**
+- Doppelganger 1
+	- Attacca [[Nadyrr]] per un totale di **9 danni**
+- Bandito 2
+	- Attacca [[Nadyrr]] ma fallisce
+- [[Alexander]]
+	- Attiva green flame blade ed attacca il doppelganger 1 per un totale di **14 danni**
+	- Mentre la fiamma verde di green flame blade attacca il bandito 1 per **10 danni**
+- Capo dei banditi
+	- Compisce a random non colpendo nessuno
+	- Colpisce a caso colpendo [[Alexander]] per un totale di **9 danni**
+- Doppelganger 2
+	- Corre nel ombra e cade sulle bilie lanciate da [[Nadyrr]]
+- [[Jhasna]]
+	- Attacca il bandito 1 per un totale di **abbastanza per ucciderlo**
+	- _Bandito 1 muore_
+	- Attacca il bandito che era caduto per un totale di **abbastanza per ucciderlo**
+	- _Bandito atterrato muore_
+- Bandito 4
+	- Cade sulle bilie lanciate da [[Nadyrr]]
+- Bandito 5
+	- Attacca alla ceca e colpisce [[Alexander]] per un totale di **7 danni**
+- Bandito 6 
+	- attacca [[Alexander]] per un totale di **4 danni**
+- Bandito 7
+	- Cade sulle bilie lanciate da [[Nadyrr]]
+## Round 2
+- [[Nadyrr]]
+	- Attacca il Doppelganger 1 per un totale di **23 danni**
+- [[ker'Chaek]]
+	- Usa il salto gith-yanki ed atterra dietro il Doppelganger 2
+	- Usando Azione impetuosa attacca il Doppelganger 2 per un totale di **13 danni**
+- Doppelganger 1
+	- Attacca [[Alexander]] per un totale di **8 danni**
+	- Attacca [[Alexander]] per un totale di **9 danni**
+		- A causa di questo attacco l'area di Oscurità si dissipa
+		- ![[sap incazzato.png|100]]
+- Bandito 2
+	-  Attacca [[Jhasna]] per un totale di **11 danni**
+- [[Alexander]]
+	- Attacca bandito 2 per un totale di **Abbastanza da ucciderlo**
+	- _Bandito 2 muore_
+- Capo dei banditi
+	-  Attacca [[ker'Chaek]] per un totale di **5 danni**
+	- Attacca [[ker'Chaek]] per un totale di **8 danni**
+- Doppelganger 2
+	-  Attacca [[ker'Chaek]] per un totale di **15 danni**
+- [[Jhasna]]
+	- Si muove provocando degli attacchi d'opportunità
+		- Doppelganger 1 la attacca per **8 danni**
+		- bandito 3 la attacca ma fallisce 
+		- bandito 6 attacca ma fallisce
+	- Cade sulle bilie lanciate da [[Nadyrr]]
+	- Attacca il capo dei banditi per un totale di **10 danni**
+- Bandito 4
+	- Attacca [[Jhasna]] con vantaggio per un totale di **5 danni**
+- Bandito 5
+	- Attacca [[ker'Chaek]] per un totale di **7 danni** ridotti a **1 danno**
+- Bandito 6 
+	- Cade sulle bilie lanciate da [[Nadyrr]]
+- Bandito 7
+	- Attacca [[Jhasna]] con vantaggio per un totale di **7 danni**
+## Round 3
+- [[Nadyrr]]
+	- Usa Fame di [[Hadar]] facendo **9 danni** a doppelganger 2, bandito 2 e 3
+- [[ker'Chaek]]
+	- Usa Second wind **6 HP**
+	- Attacca Doppelganger 2 per **16 danni**
+- Doppelganger 1
+	- _Muore per via di Fame di hadar_
+- [[Alexander]]
+	- Attacca Bandito 4 per un totale di **abbastanza per ucciderlo**
+	- _Bandito 4 muore_
+- Capo dei banditi
+	- _Se la da a gambe
+		- [[ker'Chaek]] attacca fallendo miseramente
+		- [[Jhasna]] attacca fallendo 
+- Doppelganger 2
+	-  Prende 7 danni da fame di [[Hadar]]
+- [[Jhasna]]
+	- Lancia Magic missile sul Capo dei banditi per un totale di **15 danni** 
+- Bandito 4 _Morto_
+- Bandito 5
+	- Attacca [[Jhasna]] per un totale di **5 danni**
+	- si muove prendendo attacco d'opportunità da parte di [[Jhasna]] per un totale di **8 danni**
+	- Cade sulle bilie lanciate da [[Nadyrr]]
+- Bandito 6 
+	- _Muore per via di Fame di hadar_
+- Bandito 7
+	- Cade sulle bilie lanciate da [[Nadyrr]]
+## Round 4
+- [[Nadyrr]]
+	- Attacca bandito 5 e 7 uccidendoli
+- [[ker'Chaek]]
+	- Attacca il Doppelganger 2 uccidendolo

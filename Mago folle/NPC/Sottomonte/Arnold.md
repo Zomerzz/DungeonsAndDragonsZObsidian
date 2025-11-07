@@ -1,0 +1,1 @@
+Un vampiro abbastanza grosso, la sua pelle è particolarmente bianca, occhi rossi e vanne lunghe

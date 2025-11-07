@@ -1,0 +1,1 @@
+![[Grimzik Stradivarius.png|600]]

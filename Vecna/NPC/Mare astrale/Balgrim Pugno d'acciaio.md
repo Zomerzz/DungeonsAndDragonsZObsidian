@@ -1,0 +1,1 @@
+Nano senza un braccio e senza un occhio, capelli e barba rossa.
